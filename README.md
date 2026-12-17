@@ -19,5 +19,13 @@ View your app in AI Studio: https://ai.studio/apps/drive/11cBnhQrz1W4HsE3rz8KeJq
 3. Run the app:
    `npm run dev`
 
+## Free tools
+
+More free tools from NAN Marketing Agency:
+
+- [Free AI-Generated Stock Photos](https://nan-aistock.surge.sh/) — South Asian, Ramadan and lifestyle AI stock images.
+- [Free Transparent PNGs](https://nan-pngstock.surge.sh/) — transparent PNG images ready to download and use.
+- [Mosques Near Me USA](https://nan-mosques-nearme-usa.surge.sh/) — find masjids and Islamic centers across the USA.
+
 ---
 *Built with AI Studio · by [NAN Marketing Agency](https://nidaayesha.com) — AI video ads & tools.*
