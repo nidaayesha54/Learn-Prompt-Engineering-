@@ -29,3 +29,8 @@ More free tools from NAN Marketing Agency:
 
 ---
 *Built with AI Studio · by [NAN Marketing Agency](https://nidaayesha.com) — AI video ads & tools.*
+
+## Websites
+
+- [NAN Marketing Agency — AI video ads, agents and digital marketing guides](https://nidaayesha.com/)
+- [AI Video Detector — spot AI-generated and deepfake videos](https://aivideodetector.site/)
